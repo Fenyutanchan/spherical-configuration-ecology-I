@@ -52,7 +52,7 @@ def audit(freeze=False):
     check(all(not (set(db[k]['users'])-section) for k in section-set(ENDS)),'New bypass of a spherical code output')
     old_outputs=json.loads(read(R/'audit/coding-outputs.json'))
     check(set(old_outputs)==set(ENDS) and all(db[k]['result']==text for k,text in old_outputs.items()),'Changed original code output')
-    protected=[F/'coding_map.py', F/'external/Tammes.lean', R/'audit/coding-outputs.json']+[F/x for x in ['lean-toolchain','lakefile.toml','lake-manifest.json','accept.py','build_local.py','bootstrap.py','make_tasks.py']]+list(F.glob('Sphere*.lean'))+list((F/'SphereTasks').glob('*.lean'))+list((F/'SphereChecks').glob('M*.lean'))+[R/'scripts/check_submission.py',R/'registry/partitions.json']
+    protected=[F/'seven.py', F/'external/check_sources.py', F/'coding_map.py', F/'external/Tammes.lean', R/'audit/coding-outputs.json']+[F/x for x in ['lean-toolchain','lakefile.toml','lake-manifest.json','accept.py','build_local.py','bootstrap.py','make_tasks.py']]+list(F.glob('Sphere*.lean'))+list((F/'SphereTasks').glob('*.lean'))+list((F/'SphereChecks').glob('M*.lean'))+[R/'scripts/check_submission.py',R/'registry/partitions.json']
     hashes={str(f.relative_to(R).as_posix()):hashf(f)for f in sorted(protected)}
     frozen=R/'audit/baseline.json'
     obj=dict(interface=task['version'],core=len(core),edges=sum(len(i['inputs']) for i in db.values()),files=hashes)

@@ -35,6 +35,9 @@ def compile_modules(names, env=None, force=False):
         graph[mod]=re.findall(r'(?m)^[ \t]*(?:(?:public|meta|private|all)[ \t]+)*import[ \t]+(Sphere[\w.]*)',src.read_text(encoding='utf-8-sig'))
         for m in graph[mod]:visit(m)
     for mod in names:visit(mod)
+    if {'SphereProofs.M637','SphereProofs.M638'} & graph.keys():
+        import seven
+        seven.install(CACHE,env,REQUIRED)
     order=TopologicalSorter(graph)
     order.prepare()
     def build(mod):

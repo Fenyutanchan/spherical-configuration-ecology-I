@@ -227,6 +227,10 @@ def prepare():
     elif mode.startswith('finish-'):
         required = {f for f in sources([proof(k) for k in p['ids']]+['formal/SphereTasks/Composition.lean'])
                     if f.startswith(PROOFS)}
+    if mode!='full' and ({'M637','M638'} & set(p['ids']) or any(
+            f.endswith(('/M637.lean','/M638.lean')) for f in required | (added if mode=='pr' else set()))):
+        import seven
+        seven.fetch()
     restore(required)
     (LOG/'required.json').write_text(json.dumps(sorted(required)))
 

@@ -43,6 +43,8 @@ def inspect_proof(i,partition=None):
     ok.update('SphereTasks.'+s.stem for s in SOURCES)
     if i['id'] in ('M576','M581'):
         ok.add('SphereTasks.CubeDeficit')
+    if i['id'] in ('M637','M638'):
+        ok.add('ThomsonN7.Solution')
     checked=set()
     def visit(path):
         check(path.is_file(),'Missing local helper: '+str(path))
