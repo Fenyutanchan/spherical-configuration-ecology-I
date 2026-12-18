@@ -33140,6 +33140,7 @@
         "SphereTasks.Part7"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [
         "引理 10.15"
       ],
@@ -33202,7 +33203,7 @@
         "twoMid": "SphereTasks/Part7.lean#L345",
         "twoHigh": "SphereTasks/Part7.lean#L355"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM730 (hM428 : M428) (hM429 : M429) (hM430 : M430) (hM431 : M431) : M730",
       "numeric": {
         "group": "mirror",
