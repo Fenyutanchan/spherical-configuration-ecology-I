@@ -33309,6 +33309,7 @@
         "SphereTasks.Part7"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [
         "引理 10.16"
       ],
@@ -33386,7 +33387,7 @@
         "MaxLe": "SphereTasks/Common.lean#L21",
         "mirrorCritical8": "SphereTasks/Part7.lean#L189"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM732 (hM202 : M202) (hM401 : M401) (hM201 : M201) : M732",
       "numeric": {
         "group": "mirror",
