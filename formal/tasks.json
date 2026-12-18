@@ -30303,6 +30303,7 @@
         "SphereTasks.Part6B"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "补充证明。对应库仑势文献输入的第一分支，排除最小内积不低于负十分之九的情形。",
@@ -30353,7 +30354,7 @@
         "rieszFamily": "SphereTasks/Part6.lean#L76",
         "bipyramid": "SphereTasks/Common.lean#L71"
       },
-      "recognition": "文献结果待形式化",
+      "recognition": "已验收",
       "signature": "theorem verifiedM636 : M636",
       "numeric": {
         "group": "",
