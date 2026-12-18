@@ -29,7 +29,7 @@ for pkg in json.loads(read(here / "lake-manifest.json"))["packages"]:
 with tempfile.TemporaryDirectory(prefix="sphere-statements-") as td:
     env = dict(os.environ, LEAN_PATH=os.pathsep.join([td, *dirs]))
     def run(*args):
-        subprocess.run(["lean", *args], cwd=here, env=env, check=True)
+        subprocess.run(["lean", "-j4", *args], cwd=here, env=env, check=True)
     run("--version")
     for stem in ("SphereSpace", "SphereStatements", "SphereFinite", "SphereAudit", "SphereAssembly"):
         src = stem + ".lean"

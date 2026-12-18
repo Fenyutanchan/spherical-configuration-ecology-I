@@ -37,5 +37,5 @@ if __name__=='__main__':
             log.write_text(''.join(parts[i]),encoding='utf8')
             subprocess.run([sys.executable,'../compact729/bench.py',log,lean],check=True)
             t=time.perf_counter()
-            subprocess.run(['lean','-j1',lean],check=True)
+            subprocess.run(['lean','-j4',lean],check=True)
             print('chunk',i,'seconds',round(time.perf_counter()-t,3),flush=True)

@@ -74,7 +74,7 @@ def main():
     env=environment()
     deps=[s.split()[1] for s in txt.splitlines() if s.startswith("import Sphere")]
     compile_modules(deps,env)
-    res=subprocess.run(["lean","-j1","--stdin"],input=txt,encoding="utf-8",
+    res=subprocess.run(["lean","-j4","--stdin"],input=txt,encoding="utf-8",
                        cwd=ROOT,env=env,capture_output=True)
     print(res.stdout, end="")
     print(res.stderr,end="",file=sys.stderr)

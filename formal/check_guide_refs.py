@@ -24,7 +24,7 @@ def main():
     put('SphereChecks/GuideNames.lean',text,not args.write)
     env=environment()
     compile_modules(sorted(set(m for m in data.values() if m.startswith("Sphere"))),env)
-    r=subprocess.run(['lean','-j1','SphereChecks/GuideNames.lean'],
+    r=subprocess.run(['lean','-j4','SphereChecks/GuideNames.lean'],
         cwd=ROOT,capture_output=True,encoding='utf8',errors='replace',env=env)
     if r.returncode:
         print(r.returncode,r.stderr)

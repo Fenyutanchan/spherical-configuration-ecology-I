@@ -9,7 +9,7 @@ from concurrent.futures import ThreadPoolExecutor, wait, FIRST_COMPLETED
 from graphlib import TopologicalSorter
 import time
 def run_lean(lean_args, env):
-    rc = subprocess.run(["lean","-j1",*lean_args], cwd=HERE, env=env,timeout=int(os.environ.get('SPHERE_TIMEOUT','1800')))
+    rc = subprocess.run(["lean","-j4",*lean_args], cwd=HERE, env=env,timeout=int(os.environ.get('SPHERE_TIMEOUT','1800')))
     if rc.returncode: raise SystemExit(rc.returncode)
 def environment():
     paths = [str(CACHE)]

@@ -14,7 +14,7 @@ def audit(text, names):
         check(uses <= ALLOW,'Nonstandard axiom(s) in '+name+': '+str(uses-ALLOW))
 
 def run(text,env,names):
-    r=subprocess.run(['lean','-j1','--stdin'],cwd=ROOT,input=text,
+    r=subprocess.run(['lean','-j4','--stdin'],cwd=ROOT,input=text,
         timeout=int(os.environ.get('SPHERE_TIMEOUT','1800')),capture_output=True,encoding='utf8',errors='replace',env=env)
     print(r.stdout,end='')
     if r.stderr: print(r.stderr,file=sys.stderr)

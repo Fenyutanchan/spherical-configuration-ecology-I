@@ -29,7 +29,7 @@ for j,leaf in enumerate(leaves):
         peak=0
         start=time.perf_counter()
         with p.with_suffix('.out').open('w') as log:
-            proc=psutil.Popen([lean,'-j1',str(src)],stdout=log,stderr=subprocess.STDOUT)
+            proc=psutil.Popen([lean,'-j4',str(src)],stdout=log,stderr=subprocess.STDOUT)
             while proc.poll() is None:
                 try:
                     mem=proc.memory_info()

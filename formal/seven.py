@@ -42,7 +42,7 @@ def install(cache,env,required):
         data=urllib.request.urlopen(url,timeout=120).read()
         if hashlib.sha256(data).hexdigest()!=digest:raise ValueError('Changed seven-point source')
         src.write_bytes(data)
-        subprocess.run(['lean','-j1','-DmaxHeartbeats=10000000','-o',str(dst.resolve()),'ThomsonN7/Solution.lean'],cwd=cache,env=env,check=True,timeout=18800)
+        subprocess.run(['lean','-j4','-DmaxHeartbeats=10000000','-o',str(dst.resolve()),'ThomsonN7/Solution.lean'],cwd=cache,env=env,check=True,timeout=18800)
     stamp.write_text(key)
     return key
 

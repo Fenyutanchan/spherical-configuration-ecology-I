@@ -7,7 +7,7 @@ db=generate(verify=True)
 env=environment()
 compile_modules(['SphereProofs.M885','SphereProofs.M586'],env)
 def lean(text):
-    return subprocess.run(['lean','-j1','--stdin'],input=text,cwd=ROOT,
+    return subprocess.run(['lean','-j4','--stdin'],input=text,cwd=ROOT,
         encoding='utf8',capture_output=True,env=env,errors='replace')
 def fail_on_success(args):
     r=subprocess.run([sys.executable,'-B','-X','utf8','accept.py',*args],cwd=ROOT,

@@ -23,7 +23,7 @@ def main():
         queries.append(f'#eval IO.println (reprStr (tableSearch {k} {f} {k}))')
     for label in REPS:
         queries.append(f'#eval IO.println (reprStr (rows .g{label}))')
-    res=subprocess.run(['lean','-j1','--stdin'],input='\n'.join(queries)+'\n',
+    res=subprocess.run(['lean','-j4','--stdin'],input='\n'.join(queries)+'\n',
         cwd=ROOT,env=env,encoding='utf8',stdout=subprocess.PIPE,timeout=300)
     if res.returncode:
         raise SystemExit(res.stdout)
