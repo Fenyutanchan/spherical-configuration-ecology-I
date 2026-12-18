@@ -23027,6 +23027,7 @@
         "SphereTasks.Part5"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "由偶空间的两个或三个正乘子恢复全部活跃边，并检验核方向曲率。",
@@ -23073,7 +23074,7 @@
         "mixSoft": "SphereTasks/Part5.lean#L463",
         "mixW": "SphereTasks/Part5.lean#L460"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM542 (hM534 : M534) (hM535 : M535) (hM536 : M536) (hM538 : M538) (hM539 : M539) (hM540 : M540) (hM541 : M541) : M542",
       "numeric": null
     },
