@@ -46,8 +46,9 @@ lean -j1 Sample.lean
 |[M604 #579](https://github.com/Phat-137/spherical-configuration-ecology-I/actions/runs/49261404844)|44 分 28 秒|452|2580 秒|
 |[M631 #589](https://github.com/Phat-137/spherical-configuration-ecology-I/actions/runs/49361109487)|29 分 27 秒|195|1692 秒|
 |[M703 #593](https://github.com/Phat-137/spherical-configuration-ecology-I/actions/runs/49403831995)|36 分 16 秒|81|2101 秒|
+|[M732 #869](https://github.com/Phat-137/spherical-configuration-ecology-I/actions/runs/50305969580)|40 分 55 秒|77|2342 秒|
 |[M730 #870](https://github.com/Phat-137/spherical-configuration-ecology-I/actions/runs/50308069181)|18 分 10 秒|80|977 秒|
 
 [M636 #849](https://github.com/Phat-137/spherical-configuration-ecology-I/actions/runs/50294043190) 的 144 组分在 48 个作业上，覆盖 7330 叶。每个作业 16 分 26 秒至 22 分 34 秒，中位约 20 分 13 秒。累计占用 15.92 Runner 小时，实际同时运行最多 20 个。汇总另用 38 分 38 秒，全程 1 小时 46 分 59 秒。
 
-[M730 #870](https://github.com/Phat-137/spherical-configuration-ecology-I/pull/870) 用 237 个分区、1903 对矩阵通过单题检查。优先采用这一证明，避免逐段展开原树。[M732 #869](https://github.com/Phat-137/spherical-configuration-ecology-I/actions/runs/50305969580) 改用 408 个有效盒，另排除 21 个空盒。提交者报告本机 2265 秒、峰值约 3.27 GiB，云端用时以链接为准。
+[M730 #870](https://github.com/Phat-137/spherical-configuration-ecology-I/pull/870) 用 237 个分区、1903 对矩阵通过单题检查。优先采用这一证明，避免逐段展开原树。[M732 #869](https://github.com/Phat-137/spherical-configuration-ecology-I/actions/runs/50305969580) 改用 408 个有效盒，另排除 21 个空盒。提交者报告本机 2265 秒、峰值约 3.27 GiB，云端已通过，作业耗时 40 分 55 秒。
