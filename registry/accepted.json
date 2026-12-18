@@ -2321,7 +2321,8 @@
     "reviewer": "Phat-137",
     "commit": "0402234ee8ae11962f94a592c322413cb63a25bd",
     "evidence": "audit/reports/0402234ee8ae11962f94a592c322413cb63a25bd.json",
-    "digest": "1ba1c45f0f9814463da69082f685b67f42e76bd025177c60e5a07a1433a2ebef"
+    "digest": "1ba1c45f0f9814463da69082f685b67f42e76bd025177c60e5a07a1433a2ebef",
+    "author": "Fytc"
   },
   "M530": {
     "scope": "merged",
@@ -2437,7 +2438,8 @@
     "reviewer": "Phat-137",
     "commit": "aec1f215c0dc6826ebea8bdc1a3fb4402379966f",
     "evidence": "audit/reports/aec1f215c0dc6826ebea8bdc1a3fb4402379966f.json",
-    "digest": "e546d2b2309d5886ef23ddda3436a2f7ebfb47f465ac8734ed1c500f5cedf7ff"
+    "digest": "e546d2b2309d5886ef23ddda3436a2f7ebfb47f465ac8734ed1c500f5cedf7ff",
+    "author": "Fenyutanchan"
   },
   "M543": {
     "scope": "merged",
@@ -2657,7 +2659,8 @@
     "reviewer": "Phat-137",
     "commit": "e1bb7771fda3925a825531a78efa86ca1062332f",
     "evidence": "audit/reports/e1bb7771fda3925a825531a78efa86ca1062332f.json",
-    "digest": "0d75e0ef3f87b11ac8855b2fae50b300ab9b81b2a0e330f82340a70e6d23c419"
+    "digest": "0d75e0ef3f87b11ac8855b2fae50b300ab9b81b2a0e330f82340a70e6d23c419",
+    "author": "Fenyutanchan"
   },
   "M568": {
     "scope": "baseline",
@@ -2944,7 +2947,8 @@
     "reviewer": "Phat-137",
     "commit": "519b56d51b2368579b27aea859c3b436d171b482",
     "evidence": "audit/reports/519b56d51b2368579b27aea859c3b436d171b482.json",
-    "digest": "6e343e17400452f6c388cd38bb5185fcd27f111a43936a82bc2e984d9103731d"
+    "digest": "6e343e17400452f6c388cd38bb5185fcd27f111a43936a82bc2e984d9103731d",
+    "author": "Fytc"
   },
   "M613": {
     "scope": "merged",
@@ -3133,7 +3137,8 @@
     "reviewer": "Phat-137",
     "commit": "21735a39ccce0f294f8cad0d646cd5d5bd842e21",
     "evidence": "audit/reports/21735a39ccce0f294f8cad0d646cd5d5bd842e21.json",
-    "digest": "6b269f758790b00974330e057d50b269e1746e250914d4f0ce40241b296a7f74"
+    "digest": "6b269f758790b00974330e057d50b269e1746e250914d4f0ce40241b296a7f74",
+    "author": "ChouYuanjue"
   },
   "M637": {
     "scope": "merged",
@@ -3141,7 +3146,8 @@
     "reviewer": "Phat-137",
     "commit": "889978c13c5d8015d50fa8647b010ec38cdadaaf",
     "evidence": "audit/reports/889978c13c5d8015d50fa8647b010ec38cdadaaf.json",
-    "digest": "60b2458fc8668d2f7c3cf9eb8b7a28eccb815b559fe204f75f201faacc88860e"
+    "digest": "60b2458fc8668d2f7c3cf9eb8b7a28eccb815b559fe204f75f201faacc88860e",
+    "author": "ChouYuanjue"
   },
   "M638": {
     "scope": "merged",
@@ -3149,7 +3155,8 @@
     "reviewer": "Phat-137",
     "commit": "4234c124f6a57023bef2e0910a2260f3f00f728a",
     "evidence": "audit/reports/4234c124f6a57023bef2e0910a2260f3f00f728a.json",
-    "digest": "80b70568ffa80282ecca7c1e0611ee3453e5fbe4ce04747f9276ccdf60c78418"
+    "digest": "80b70568ffa80282ecca7c1e0611ee3453e5fbe4ce04747f9276ccdf60c78418",
+    "author": "ChouYuanjue"
   },
   "M701": {
     "scope": "merged",
@@ -3347,7 +3354,8 @@
     "reviewer": "Phat-137",
     "commit": "7ee6c35fbaa3278e71417fe56c4d0867ff1dc20a",
     "evidence": "audit/reports/7ee6c35fbaa3278e71417fe56c4d0867ff1dc20a.json",
-    "digest": "4992f81eb455e4df8b259ffce479b8cfe61e127546ede44918b7cda481a35d00"
+    "digest": "4992f81eb455e4df8b259ffce479b8cfe61e127546ede44918b7cda481a35d00",
+    "author": "inertia42"
   },
   "M731": {
     "scope": "merged",
@@ -3364,7 +3372,8 @@
     "reviewer": "Phat-137",
     "commit": "cf6e6e5f6c819ae764f3386d7b0b903b0e81768b",
     "evidence": "audit/reports/cf6e6e5f6c819ae764f3386d7b0b903b0e81768b.json",
-    "digest": "a9ff24449542abcbe1e5c98b6e2d5443d366c723caddf0a51b63a86376cdbc94"
+    "digest": "a9ff24449542abcbe1e5c98b6e2d5443d366c723caddf0a51b63a86376cdbc94",
+    "author": "inertia42"
   },
   "M735": {
     "scope": "merged",

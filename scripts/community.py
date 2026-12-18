@@ -17,10 +17,11 @@ def save(f,s,verify=False):
     t.write_text(s,encoding='utf8',newline='\n')
     t.replace(path)
 def gh(*args):return subprocess.check_output(['gh',*args],text=True,encoding='utf8').strip()
-def record(report,pr,reviewer,db,done):
+def record(report,pr,reviewer,db,done,author):
     r=load(report)
     need(pr and re.fullmatch(r'https://github\.com/[\w.-]+/[\w.-]+/pull/\d+',pr) and reviewer,'Missing PR or reviewer')
     need(r.get('passed') is True and not r.get('incremental',True) and r.get('tasks') and r['interface']==db['version'],'Invalid evidence')
+    need(author and re.fullmatch(r'[A-Za-z0-9-]+',author),'Supply PR login with --author')
     sha=r.get('candidate','')
     need(re.fullmatch('[0-9a-f]{40}',sha),'Use the PR check report')
     for file,h in r['sha256'].items():
@@ -30,7 +31,7 @@ def record(report,pr,reviewer,db,done):
     for k in r['tasks']:
         need(k not in done,'Already accepted '+k)
         proof='formal/'+db['tasks'][k]['proof']
-        done[k]=dict(scope='merged',pr=pr,reviewer=reviewer,commit=sha,evidence=path,digest=r['sha256'][proof])
+        done[k]=dict(scope='merged',pr=pr,reviewer=reviewer,commit=sha,evidence=path,digest=r['sha256'][proof],author=author)
     save(path,dump(r))
     save('registry/accepted.json',dump(dict(sorted(done.items()))))
     subprocess.run([sys.executable,'-X','utf8','-B','make_tasks.py'],cwd=R/'formal',check=True)
@@ -67,6 +68,7 @@ def main():
     a.add_argument('--record')
     a.add_argument('--pr')
     a.add_argument('--reviewer')
+    a.add_argument('--author')
     x=a.parse_args()
     db=load('formal/tasks.json')
     done=load('registry/accepted.json')
@@ -74,7 +76,7 @@ def main():
     issues=load('registry/issues.json')
     need(sum(map(bool,[x.check,x.publish,x.record]))<=1,'Choose one operation')
     if x.record:
-        record(x.record,x.pr,x.reviewer,db,done)
+        record(x.record,x.pr,x.reviewer,db,done,x.author)
         db=load('formal/tasks.json')
     tasks=db['tasks']
     need((set(issues)|set(claims)|set(done))<=set(tasks),'Unknown registry entry')

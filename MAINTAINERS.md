@@ -50,7 +50,7 @@ Lean 的编译期代码可能执行本地操作。文本筛查与公理列表不
 下载最新检查的 `submission.json` 并比对题面版本、基线、PR 头提交、拟合并提交、文件摘要、用时和公理输出。报告不含私密的仓库写凭据，也不授予合并权。通过代码审阅并合并源码后，在当前主分支工作目录执行下列本地登记命令。
 
 ```sh
-python -X utf8 -B scripts/community.py --record logs/submission.json --pr https://github.com/Phat-137/spherical-configuration-ecology-I/pull/123 --reviewer REVIEWER
+python -X utf8 -B scripts/community.py --record logs/submission.json --pr https://github.com/Phat-137/spherical-configuration-ecology-I/pull/123 --reviewer REVIEWER --author PR_GITHUB_LOGIN
 python -X utf8 -B scripts/audit.py
 python -X utf8 -B scripts/community.py --check
 ```
