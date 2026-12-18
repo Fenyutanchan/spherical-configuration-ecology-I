@@ -1,0 +1,146 @@
+[
+  {
+    "name": "M730-00.xz",
+    "size": 26967872,
+    "sha256": "d9081a1aa63225672e65dd4d1decab61f2f051b13ade1f5c44da96fe8af7786e",
+    "raw": "caed85aac986cdd1cb0ed81f3f727f3466e5f486a11deae0259d36071fdc056f"
+  },
+  {
+    "name": "M730-01.xz",
+    "size": 26708396,
+    "sha256": "d136664b0a13613d9ff0f5671750250a3ce398985b1bb2e3bfbb5d928c2faf4e",
+    "raw": "0af3177f976675dad30dfc863d861699713bbe334f7c1d4810d2b67b5e72c519"
+  },
+  {
+    "name": "M730-02.xz",
+    "size": 26446624,
+    "sha256": "4c1a4961bbf51e944ea440cb884d2630fb18ce87f50eef49e60027e1795e4b2f",
+    "raw": "7d2763067f2a98176c7c923c0f9f6adc0b0017d3c2d936e070033e7f9c40da3d"
+  },
+  {
+    "name": "M730-03.xz",
+    "size": 26155736,
+    "sha256": "a67c316d699c0bcf6a0d41c0cb5723d214ac089995b98172e92524080dd88dcb",
+    "raw": "82f30799b193843068bcc054872c9b0b531b76636dcd1be12081e36e1532077c"
+  },
+  {
+    "name": "M730-04.xz",
+    "size": 24543224,
+    "sha256": "1659ffc463dc35e134f50b55083fdb09c129e9c6a4dc65a9d2a0f9142ce7faf3",
+    "raw": "b2611592e774423f2761eb2b22cf3ef929db718144dcf08664d1db6ff6146816"
+  },
+  {
+    "name": "M730-05.xz",
+    "size": 24721720,
+    "sha256": "7a2167f2be795f925a4d330fca0bc3376c8c18fdab05ed9716f9c1376f3b635a",
+    "raw": "0182c18decdcf9bf32c0c25c6f35cbd5e480f68f6c2fc663ae47687b84ecae14"
+  },
+  {
+    "name": "M730-06.xz",
+    "size": 24986912,
+    "sha256": "a3ef8a2c0d5256cd5d9abeeac81030d81f827ab85c2c41288369fb61ef923093",
+    "raw": "13fe516303dc9d542611d410dd00b93f0103c4205ebfaf4fa8772436987578de"
+  },
+  {
+    "name": "M730-07.xz",
+    "size": 25780000,
+    "sha256": "97c5b2f89b7041ecb0e9cbfe2e447e9176f67586f49738128fe3185a06258588",
+    "raw": "d06251e1208d17d50f6c27fad76eeca00cc444ebf5016159b39b0181f9f49a32"
+  },
+  {
+    "name": "M730-08.xz",
+    "size": 26468924,
+    "sha256": "6ae2f98929674c97012485a2a1b1466162e5f349fa52580d1faf5d8f83d66021",
+    "raw": "d1e0e38399d3bf42281578c378aae062fc9fc3819a4ef27a8adb73d103c6acd5"
+  },
+  {
+    "name": "M730-09.xz",
+    "size": 25341968,
+    "sha256": "5631b9049596a498bb0691d6778040f108bfbcfc9ee9661ebc99b85b1f94bb82",
+    "raw": "3faff6c45f9ded9a91c570447d018a956b4d0b193565901b8765e5f6b3af468f"
+  },
+  {
+    "name": "M730-10.xz",
+    "size": 25982640,
+    "sha256": "3893b2c944024f2acff2076eb30e8f0618d88d6d222b8139744f01f083efd2b0",
+    "raw": "da27077cfe07d100dc4fee31a8de2562124f906d89a77a8ccc816f8c464d21bf"
+  },
+  {
+    "name": "M730-11.xz",
+    "size": 26746696,
+    "sha256": "f22150942da494d5ae572fc33458d13656d04afa8e75c6d5ae66da95d01d3d7e",
+    "raw": "067b03c0edc3f919226b28f3f3e24d0ea085856729f7091fb0171328b37284f4"
+  },
+  {
+    "name": "M730-12.xz",
+    "size": 24941588,
+    "sha256": "e56cbc95bcbe5ff8348776ae7a3a02783e2fcb86d450bf1fcf1bfcfc6f634232",
+    "raw": "bd96a87c1e80191a24560ec44b3b5684da9d05357acf70fc569ebaac4e2640f1"
+  },
+  {
+    "name": "M730-13.xz",
+    "size": 25571168,
+    "sha256": "a0b22d1396bff054c9586f9ebc7758986a3f987b73de9e6ed4328f543ff9f605",
+    "raw": "02017a53177748312c0ee4deb5981dbde5bc3e5376843d707989f2be5e34e0e9"
+  },
+  {
+    "name": "M730-14.xz",
+    "size": 26462712,
+    "sha256": "49ea496df2e6ceaacb3c07a0ddfca88ba71e707fb5ec63f8ccde1fe4bf0bcd44",
+    "raw": "0814487d0a7abc1980f1e0bbc5c3c46fd7fc13946836f42daf4eebf0dd13bebc"
+  },
+  {
+    "name": "M730-15.xz",
+    "size": 26613924,
+    "sha256": "307ffa9c0c07f2d24b27b619c6b12a8ac27b35637a4cc20ace8fa7c86f7f33a9",
+    "raw": "756588cd674e2dbd39524e05715593aa626feeb39bfca6959d43be8df0da595b"
+  },
+  {
+    "name": "M730-16.xz",
+    "size": 25606072,
+    "sha256": "6ae6d48cd8d95cd8354e69d2c9fc8c8f8da692562853a19380ccf345eef6da6b",
+    "raw": "bf55221ffe5e31c27398eb1875a7b0d35970a05f299f718d2a6eae38d3799308"
+  },
+  {
+    "name": "M730-17.xz",
+    "size": 24827020,
+    "sha256": "34412a7dfa36d12ceb1c280806240f5ea47f833ed51fec8e91e9104b4183fe8c",
+    "raw": "0b70c39b2361bb85c0ad33b717d92b474723e43d49e29f02a1fbdae829e9fd7e"
+  },
+  {
+    "name": "M730-18.xz",
+    "size": 25019780,
+    "sha256": "61baa39c76728d0a071b758cc399b94ab2ab538611db0ee873a5de3790352527",
+    "raw": "62610bff5e1d97afb3294519d9bbcff3840a57a6263cc3e227112a9b01ef7962"
+  },
+  {
+    "name": "M730-19.xz",
+    "size": 24859284,
+    "sha256": "cdc37ca1013d3e25752f35864678cc94e70cffa3bdae720cc46beef3c4e9ba59",
+    "raw": "3aa63804a9fd2e378c426c18fa5b52da63a3f3667b6bbff09fb485efe7b81a7b"
+  },
+  {
+    "name": "M730-20.xz",
+    "size": 24845568,
+    "sha256": "f5eb98ca29e6a1a8e7e4971f402e3b9e2bb3bd0fa0df7aa174b7c681ce6b9ba8",
+    "raw": "b36bd081a32ae4dadd12a0f5c918109bf614d0c253fcb77cb562dc7b1bcda6dd"
+  },
+  {
+    "name": "M730-21.xz",
+    "size": 22952108,
+    "sha256": "6a272d49f3f0c6ea23be0bc253ae21a288855c8ce7a87f0c35b7d7d61ca8cd54",
+    "raw": "a8d03dbc5bfcbd6aa82906354aa0719b5c5990a0d60e297f0ba04d33bd31f1e5"
+  },
+  {
+    "name": "M730-22.xz",
+    "size": 23366952,
+    "sha256": "d3eaf64444a0b1a011286c225620f2d66c35111ca8a14e16ae0dfdff99491e33",
+    "raw": "86cdcd21d9ca1a5ec23fffeca10d0c4575fdbaf0a51087f80b3cdc877acfbfe9"
+  },
+  {
+    "name": "M730-23.xz",
+    "size": 15423616,
+    "sha256": "caf7b88682fe95befb0b45bfdc41d88f6237bdf5399195a327a20ff86f14685a",
+    "raw": "17e1efe3231bd8e5d21ac5fb1b58fee3847544cbda40e132dc2b65adfcfd841c"
+  }
+]

@@ -8,7 +8,7 @@ def patch(old,new):
     assert s.count(old)==1,old
     s=s.replace(old,new)
 
-patch('struct LP{','''struct Ray { double t[18], slope; };
+patch('struct LP{','''struct Ray { double t[edges], slope; };
 struct LP{
  Ray rays[128];
  vector<pair<int,double>> keep;''')
@@ -18,7 +18,7 @@ patch('scale+=mult;', 'keep.emplace_back(cols[i]-N,mult);scale+=mult;')
 patch('LP z;z.init();nLP++;','''if(replay) return readBand(ed,a,b,il,ih,L);
     LP z;z.init();nLP++;''')
 patch('double sum=0,ld=0;affine cut{};', '''Ray& ray=z.rays[z.n];ray.slope=0;
-       for(int i=0;i<18;i++)ray.t[i]=max(0.,t[i])/T;
+       for(int i=0;i<edges;i++)ray.t[i]=max(0.,t[i])/T;
        double sum=0,ld=0;affine cut{};''')
 patch('cut.acc(L,-slope);','ray.slope=slope;cut.acc(L,-slope);')
 patch('if(u)return u<0;', 'if(u<0)saveBand(z,ed,a,b,il,ih,L);if(u)return u<0;')
@@ -37,8 +37,14 @@ patch('double v=ps[i]/norm;', '''U raw=0;
        double v=ldexp(double(num),-46);''')
 patch('assert(sum<1.-1.e-11);','assert(norm2<=(Wide(1)<<92)&&sum<1.-1.e-11);')
 patch('struct Data{',Path('witness.hpp').read_text()+'\nstruct Data{')
-s=(src/'angular.hpp').read_text().replace('#include "comparison.hpp"',s)
-s=(src/'four/global.cpp').read_text().replace('#include "../angular.hpp"',s)
+task=sys.argv[2] if len(sys.argv)>2 else '723'
+if task=='730':
+    s=(src/'regions/cover.cpp').read_text().replace('#include "../comparison.hpp"',s)
+else:
+    assert task in ('723','729')
+    s=(src/'angular.hpp').read_text().replace('#include "comparison.hpp"',s)
+    s=(src/('four/global.cpp' if task=='723' else 'angles/narrow.cpp')).read_text().replace('#include "../angular.hpp"',s)
+s=s.replace('#pragma omp parallel for schedule(dynamic,1) num_threads(3)','')
 patch('if(argc==3&&string(argv[1])=="--emit"){','''assert(argc==5||argc==6);
  replay=string(argv[3])=="verify";assert(replay||string(argv[3])=="export");
  if(replay){rd.open(argv[4],ios::binary);assert(rd);}
@@ -50,7 +56,7 @@ patch(' pre();',''' if(!replay)pre();
  else{
    assert(argc==6);
    ifstream grid(argv[5],ios::binary);assert(grid);
-   for(int j=17;j<=69;j++){
+   for(int j=lowGrid;j<=69;j++){
      ht_[j]=j==69?1./3:(265+j)/1000.;
      for(int n=5;n<=64;n++)for(int a=5;a<=n;a++){
        U v=0;for(int i=0;i<6;i++){int c=grid.get();assert(c>=0);v|=U(c)<<(8*i);}

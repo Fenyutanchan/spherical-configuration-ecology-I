@@ -28547,7 +28547,7 @@
         "group": "seven",
         "reference": "seven/series.py、seven/interval112.py，§9.2.3、D.6",
         "scope": "复算逆平方基础核及负对数核两条射线的十阶系数差。须证明五阶稳定响应决定十阶能量及系数差等于两倍相位偏导，区间含零不能当作精确恒等。",
-        "external": "待重放"
+        "external": "[系数已复算](witnesses/M614.json)"
       }
     },
     "M615": {
@@ -31541,7 +31541,7 @@
         "group": "mirror",
         "reference": "mirror/seven/global.cpp、mirror/seven/constants.py，§10.2.3",
         "scope": "从角域重新覆盖，输出两列范围，第二列 b≤0.28。须证明仅用固定配对驻定及参照能量比较即可剪枝，零号边按标号排除，其他相同内积仍计入。",
-        "external": "待重放"
+        "external": "[见证已回读](witnesses/README.md)"
       }
     },
     "M713": {
@@ -31824,7 +31824,7 @@
         "group": "mirror",
         "reference": "mirror/seven_b/v.cpp，§10.2.7",
         "scope": "检查混合矩严格正的两域，第二列放宽至 b≤0.30。须把各符号组合上的共同速度落实为保持同一标号配对的曲线，并推出实际能量导数严格正。",
-        "external": "待重放"
+        "external": "[见证已回读](witnesses/README.md)"
       }
     },
     "M716": {
@@ -32366,7 +32366,7 @@
         "group": "mirror",
         "reference": "mirror/cube/check.cpp，§10.3.2",
         "scope": "检查三个驻点区域的二次型和高次尾界。须保留角度主值，处理第一组半径差趋零的极限，并证明非零偏差给出同一镜面内的严格变分。",
-        "external": "待重放"
+        "external": "[见证已回读](witnesses/README.md)"
       }
     },
     "M722": {
@@ -33002,7 +33002,7 @@
         "group": "mirror",
         "reference": "mirror/order/compare.cpp，§10.4.1",
         "scope": "同一间隙取五次起的二十五组单侧检查，另证两侧分摊和次数延伸。程序保留的第四次独立检验不作本题前提，低阶用共同比较高度。",
-        "external": "待重放"
+        "external": "[见证已回读](witnesses/README.md)"
       }
     },
     "M729": {
@@ -33104,7 +33104,7 @@
         "group": "mirror",
         "reference": "mirror/angles/narrow.cpp、mirror/angles/narrow.tree、mirror/angles/constants.py，§10.4.2、D.8.1",
         "scope": "核对两个不同间隙的七个角参数及子树覆盖。须证明保留盒能按同一标号转为直角坐标，或有同一参照控制所有五次以上的幂和。",
-        "external": "待重放"
+        "external": "[见证已回读](witnesses/README.md)"
       }
     },
     "M730": {
@@ -33205,7 +33205,7 @@
         "group": "mirror",
         "reference": "mirror/regions/cover.cpp、mirror/regions/cover.tree，§10.4.3、D.8.1",
         "scope": "处理 0.280<T<0.370 的两个根盒及分界。须证明每个保留盒整体进入三个闭区域之一，或证明实际高度比较，不能只采用线性求解器的报告。",
-        "external": "待重放"
+        "external": "[见证已回读](witnesses/README.md)"
       }
     },
     "M731": {
@@ -33389,7 +33389,7 @@
         "group": "mirror",
         "reference": "mirror/stationary/check.cpp、mirror/stationary/check.tree、mirror/stationary/variation.hpp，§10.4.4、D.8.1",
         "scope": "只覆盖低端收紧后的坐标域，含 T=0.280。须核对三偏差同时变号的对称性、速度和正定性对实际导数的含义。宽域收紧由 M731 给出。",
-        "external": "待重放"
+        "external": "[见证已回读](witnesses/README.md)"
       }
     },
     "M733": {
@@ -33498,7 +33498,7 @@
         "group": "mirror",
         "reference": "mirror/regions/force.cpp、mirror/regions/force.tree、mirror/stationary/variation.hpp，§10.4.4、D.8.1",
         "scope": "仅核验区域 I、II 的驻点检验及高次延伸。须核实联合分量的限制、共同速度与分裂规则。区域 III 由 M734 解析处理，quadratic/check.cpp 是额外复核。",
-        "external": "待重放"
+        "external": "[见证已回读](witnesses/README.md)"
       }
     },
     "M734": {

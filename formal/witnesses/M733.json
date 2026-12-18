@@ -1,0 +1,20 @@
+[
+  {
+    "name": "M733-00.xz",
+    "size": 14027108,
+    "sha256": "15910dcfe5d3cff5522dbc6a104e8a9cbe3010fb6f031c71dc1459d03aa7d382",
+    "raw": "a6638a554249410fdc06bad99c875a2bd04b00f2b70f56ca83d517096c9dee42"
+  },
+  {
+    "name": "M733-01.xz",
+    "size": 11561152,
+    "sha256": "b6101ffcbf0b265b828d9170b7af55e6e1d3759b4a84c14f5932c867bf1b6fc8",
+    "raw": "cbcaeeefadd94f993cc8c661df1cf678ab2b4fc3ea28341b6d61a1ff76f556ba"
+  },
+  {
+    "name": "M733-02.xz",
+    "size": 5107284,
+    "sha256": "6c6959e2d6f2b2716944179073ac2d1717bca82a238549e69d0677f5c8861b0e",
+    "raw": "136ed4211bee22a7c135282d56d4d4c5bb43989368b3748d33bfe73fb0719100"
+  }
+]

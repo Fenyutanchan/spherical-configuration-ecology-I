@@ -27,7 +27,7 @@ struct Stream{
  void finish(){if(replay)assert(!buf);else if(n)byteOut(buf);}
 };
 struct Support{
- U q[18],mult,beta;
+ U q[edges],mult,beta;
  I slope;
  I coeff[9];
  void io(Stream& s,int p,int count){
@@ -51,7 +51,7 @@ double pu(double x,int n,bool upper){
 }
 bool derive(Support& t,int p,const affine* ed,int a,int b,int il,int ih,const affine& L){
  double sum=0,ld=0,bound=0;affine cut{};
- for(int i=0;i<18;i++){
+ for(int i=0;i<edges;i++){
     double v=double(t.q[i])/(U(1)<<p);
     double y=powi(v,a-1)*w[i];sum+=y;ld+=y*v;cut.acc(ed[i],y);
     bound=up(bound+pu(v,a,true)*w[i]);
@@ -106,7 +106,7 @@ void saveBand(LP& z,const affine* ed,int a,int b,int il,int ih,const affine& L){
         U mult=llround(w/mx*(U(1)<<p));if(!mult)continue;
         auto& r=z.rays[i];auto& u=t[count++];
         u.mult=mult;u.slope=llround(r.slope*S);
-        for(int j=0;j<18;j++)u.q[j]=llround(r.t[j]*(U(1)<<p));
+        for(int j=0;j<edges;j++)u.q[j]=llround(r.t[j]*(U(1)<<p));
     }
     if(count==1)t[0].mult=1;
     if(verify(t,count,p,ed,a,b,il,ih,L)){

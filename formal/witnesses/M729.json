@@ -1,0 +1,62 @@
+[
+  {
+    "name": "M729-00.xz",
+    "size": 27954932,
+    "sha256": "bf45f578cdf2a07649976f3d873353daa890b975ad7c3f810fa998c7fa196d3b",
+    "raw": "40d211aa7c96c99bcb63bcb88cd7f0549a29aeb8cf9fa00fd2505e53d138da1d"
+  },
+  {
+    "name": "M729-01.xz",
+    "size": 26661576,
+    "sha256": "2d1a391a08b6ab2e3f8834febb8e1f46897f0ca15284b78a68d5078678f11c46",
+    "raw": "83435e90b2a732c458e596d1897cd790fb7bc6c80f0ed69dc1c6fa0884f69010"
+  },
+  {
+    "name": "M729-02.xz",
+    "size": 26489456,
+    "sha256": "76acd159a55441deb7610a60ef024c005bf190f3a1d03b808b1e96295cf446dc",
+    "raw": "5e7184d168b421baf67fb607c4a619c4096658f0b7e9798cc5ccef02ce884e0d"
+  },
+  {
+    "name": "M729-03.xz",
+    "size": 26433976,
+    "sha256": "0d9f15f4b2cd52369873ba65e60457cc96413e15e9ba00c3ce9acd7b4c45b45d",
+    "raw": "9e50af0cae487602add87cb91ef6b9ab43e4defb8930d0565c3596f0a337d1d4"
+  },
+  {
+    "name": "M729-04.xz",
+    "size": 26522668,
+    "sha256": "9493209d34f4f36fad7ad09cdf96444440743c2b7912215b28a0013941dc4afb",
+    "raw": "56c7f947a2f036bcc13d935d43de15dd9beae49b952f7525f71beed0a402cd9c"
+  },
+  {
+    "name": "M729-05.xz",
+    "size": 25346312,
+    "sha256": "51d1824f6fbfa66127b17a2ca58fb4ce680359a2996deb01fed3df73a6605d99",
+    "raw": "84db32c6802fd901b48d994ffa05780da8e5c544faae906eaf587b22850b1aa0"
+  },
+  {
+    "name": "M729-06.xz",
+    "size": 23843276,
+    "sha256": "ced78d2891070608e961d3b123541086363a697e04d2f630d05a0c2e7c6175c9",
+    "raw": "fbc883828cf601641db166048063cee93d9e0cf83bc641db26155dedbd450322"
+  },
+  {
+    "name": "M729-07.xz",
+    "size": 27102760,
+    "sha256": "9bbc5bfefb2933fadac81a71694c9675723edca835e5f872415734bb70df5647",
+    "raw": "b0b3c454dc4201db49ce935a138cc5b44620e8959a35fe25a03a11db253eea26"
+  },
+  {
+    "name": "M729-08.xz",
+    "size": 27506744,
+    "sha256": "ce9ec116774e43c38ce6a85e67a6825e4884ddd28243a28f239a524e20364c03",
+    "raw": "982e226eb55db07289bf652346b3ea122d9e0c79f6812514a3b16d59952278e6"
+  },
+  {
+    "name": "M729-09.xz",
+    "size": 21501048,
+    "sha256": "9d1d3ce3031d7e98fa79cd9b17f4f81519ca15e3ffcc9814c6aebafd6510b442",
+    "raw": "1364ee42d3480603fa4f8c50418c52ffa19d71bfc52db6fb90ee0b81a481b9e5"
+  }
+]

@@ -52,6 +52,7 @@ def render(db,order,verify):
     hashes={f:digest(read(ROOT/f)) for f in files}
     rev=digest(json.dumps(hashes,sort_keys=True))
     registry=['# 认领登记表','','本表列出已关联的 Issue。认领以该 Issue 第一条仍然有效且范围不重叠的留言为准。这里的“已有”限于当前题面的直接证明或条件证明。每个节点单独记录实际复核和合并结果。','','|编号|题目|状态|Issue 与认领记录|PR 与核验记录|','|---|---|---|---|---|']
+    witnesses={'M614','M712','M715','M721','M728','M729','M730','M732','M733'}
     nums=['# 大数值证书任务','','共 '+str(len(NUM))+' 项，'+str(sum(db[k]['main'] for k in NUM))+' 项进入主线。点击编号查看完整实数命题、条件、使用者和独立核验命令。所列脚本按原论文的分组执行，可能一并核验其他任务。这里没有把脚本运行结果或旧的局部 Lean 计算当作本任务的证明。','','M636 至 M638 另用[公开源码与定理定位]('+EXT_ROOT+'info/THEOREM_MAP.md)，固定提交 `25f2fa53119273458cfbb3c4230904bffdd61e53`。已核对上游题面并编译条件转接，尚未重放上游整套证明。其余程序路径以 [cert](../论文全文/cert/) 为基准。要求见 [验收办法](09-交付与验收.md)。表中的“待重放”指这一版题面的逐项核对状态。','','|任务|用途|分组|原附件与范围|本版外部复核|','|---|---|---|---|---|']
     dirs={j:[f'# {j}　{title}','',guide,'','[总表](../06-八部分任务与组合.md) · [认领登记](../认领登记.md) · [验收办法](../09-交付与验收.md)','','|任务|数学结论|直接输入|范围|类别|交付|','|---|---|---|---|---|---|'] for j,(title,guide) in PARTS.items()}
     for k,i in db.items():
@@ -63,6 +64,8 @@ def render(db,order,verify):
         if k in NUM:
             groups,files_,limits=NUM[k]
             state={'M723':'[全树见证复核通过，Lean 待交付](m723/README.md)','M451':'已复算有限盒，解析推导待证','M869':'已独立复算全部 256 项'}.get(k,'待重放')
+            if k in witnesses:
+                state='[系数已复算](witnesses/M614.json)' if k=='M614' else '[见证已回读](witnesses/README.md)'
             i['numeric']=dict(group=groups,reference=files_,scope=limits,external=state)
             nums.append(f"|{link(k,'任务卡/')} {role(i)}|{name}|`{groups or '外部工程'}`|{files_}<br>{limits}|{state}|")
         claim=CLAIMS.get(k,{})
@@ -90,6 +93,8 @@ def render(db,order,verify):
                 a.append(f'|`h{x} : {x}`|[{z["title"]}](../{path(z["module"])}#L{z["line"]})|')
             a+=['','每个输入均为该题的结论。证明中通过显式形参使用，不导入上游证明。','']
         a+=formalize(i)
+        if k in witnesses:
+            a+=['**现成数据**　[见证、读取方法和复核命令](../witnesses/README.md) · [Lean 实测与排期](../witnesses/timing.md)。按原路线只需认证给定数据、证明覆盖并推出题面。无需重新搜索。下方原论文脚本供回查。','']
         if k in ('M576','M581'):
             a+=['[共享引理 CubeDeficit](../SphereTasks/CubeDeficit.lean) · [论文 §8.12.5](../../论文全文/七点与八点球面完全单调能量的全局实现与几何分类.md#L4552) · [乘子公式](../../论文全文/七点与八点球面完全单调能量的全局实现与几何分类.md#L4598)','']
         if i['notes']: a+=['**与原文的关系**　'+' '.join(i['notes']),'']
