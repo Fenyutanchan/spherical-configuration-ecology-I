@@ -12,7 +12,11 @@
 
 ## 已完成的转换
 
-[转换证明](formal/external/Bridges.lean)已在本项目工具链上核验。上游定义和定理类型已从固定提交提取，作为局部形参检查了两份模板中的转换。六项的上游证明尚未在同一工具链下实际导入并验收，故六题均待交付。详情见[定义及归一化推导](formal/external/Sources.md)。
+[转换证明](formal/external/Bridges.lean)已在本项目工具链上核验。上游定义和定理类型已从固定提交提取，作为局部形参检查了两份模板中的转换。详情见[定义及归一化推导](formal/external/Sources.md)。
+
+* M636 已采用 [#849 的独立证明](formal/SphereProofs/M636.lean)。[整树验收](https://github.com/Phat-137/spherical-configuration-ecology-I/actions/runs/50294043190/job/155168882577)汇合 144 批及种子子树，直接核对了 `verifiedM636`。
+* M637、M638 的[七点专项检查](https://github.com/Phat-137/spherical-configuration-ecology-I/actions/runs/50303343572/job/155171001024)已在 Lean 4.36.0 导入固定版本的七点证明，核对三条上游声明和两个交付定理的传递公理。主线仍需接入该依赖。
+* M593–M595 的[八点上游编译](https://github.com/Phat-137/spherical-configuration-ecology-I/actions/runs/50303343572)尚未通过，三条交付定理待核验。
 
 ### 七点库仑势
 
