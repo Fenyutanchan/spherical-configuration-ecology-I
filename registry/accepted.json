@@ -2643,6 +2643,14 @@
     "digest": "172bf3f7e49e1e11f9234e5caffd0274b67c0476053bc42421bfa9d89f5091d5",
     "author": "Fytc"
   },
+  "M567": {
+    "scope": "merged",
+    "pr": "https://github.com/Phat-137/spherical-configuration-ecology-I/pull/867",
+    "reviewer": "Phat-137",
+    "commit": "e1bb7771fda3925a825531a78efa86ca1062332f",
+    "evidence": "audit/reports/e1bb7771fda3925a825531a78efa86ca1062332f.json",
+    "digest": "0d75e0ef3f87b11ac8855b2fae50b300ab9b81b2a0e330f82340a70e6d23c419"
+  },
   "M568": {
     "scope": "baseline",
     "evidence": "formal/组合测试输出.txt",

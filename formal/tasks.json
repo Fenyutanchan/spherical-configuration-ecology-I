@@ -25098,6 +25098,7 @@
         "SphereTasks.Part5"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [
         "定理 8.3"
       ],
@@ -25139,7 +25140,7 @@
         "attainedRank": "SphereTasks/Part5.lean#L242",
         "C2v": "SphereStatements.lean#L74"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM567 (hM122 : M122) (hM124 : M124) (hM309 : M309) (hM320 : M320) (hM501 : M501) (hM514 : M514) (hM566 : M566) : M567",
       "numeric": null
     },
