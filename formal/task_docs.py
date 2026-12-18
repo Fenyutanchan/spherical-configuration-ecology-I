@@ -62,7 +62,7 @@ def render(db,order,verify):
         i['numeric']=None
         if k in NUM:
             groups,files_,limits=NUM[k]
-            state={'M451':'已复算有限盒，解析推导待证','M869':'已独立复算全部 256 项'}.get(k,'待重放')
+            state={'M723':'[全树见证复核通过，Lean 待交付](m723/README.md)','M451':'已复算有限盒，解析推导待证','M869':'已独立复算全部 256 项'}.get(k,'待重放')
             i['numeric']=dict(group=groups,reference=files_,scope=limits,external=state)
             nums.append(f"|{link(k,'任务卡/')} {role(i)}|{name}|`{groups or '外部工程'}`|{files_}<br>{limits}|{state}|")
         claim=CLAIMS.get(k,{})
