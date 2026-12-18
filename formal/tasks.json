@@ -28326,6 +28326,7 @@
         "SphereTasks.Part6"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "消去稳定变量，用指数差为十的倍数重排级数，得到独立变量中的解析约化。",
@@ -28377,7 +28378,7 @@
         "radialDer": "SphereTasks/Part6.lean#L122",
         "criticalD": "SphereTasks/Part6.lean#L103"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM612 (hM610 : M610) (hM611 : M611) (hM130 : M130) : M612",
       "numeric": null
     },
