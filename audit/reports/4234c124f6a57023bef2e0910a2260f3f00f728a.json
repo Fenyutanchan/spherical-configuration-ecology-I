@@ -1,0 +1,50 @@
+{
+  "started": "2026-12-18T15:21:01.359500+00:00",
+  "passed": true,
+  "incremental": false,
+  "interface": "f8ce42c86831b44abee0693f5d56cc02a50d804ab9849ea0c594b96677a5f699",
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "sha256": {
+    "formal/SphereProofs/M638.lean": "80b70568ffa80282ecca7c1e0611ee3453e5fbe4ce04747f9276ccdf60c78418",
+    "formal/SphereWork/M638/BipyramidConfig.lean": "347582361a486dca0a511371ec7b8a1c298424804cbb10edcde69e95a8dcbdfe",
+    "formal/SphereWork/M638/Bridge.lean": "9b3cc576cefba231f87098cff101578dc776212552120e1a10a0b26099bacbb1",
+    "formal/SphereWork/M638/Cap.lean": "9492452c5bb04cd979dfcb202b3f8bae0aac4ac2a20131426639e5f49ea02250"
+  },
+  "tasks": [
+    "M638"
+  ],
+  "parts": [],
+  "archive": {
+    "name": "lean-modules-50325012792-1",
+    "modules": {
+      "formal/SphereProofs/M638.lean": {
+        ".olean": "5f74101314a998e908d61f17b37986e055f23a3025443588ba7bff4eda817034",
+        ".sha256": "198a490dcdd992d18c44677faf20988a276f0f1ade45159f4a41d28d2aed4d47"
+      },
+      "formal/SphereWork/M638/BipyramidConfig.lean": {
+        ".olean": "5f7cb909965b97578c29697403b74d0d6d05414560eb4b2ffe0ae4d23f9b6898",
+        ".sha256": "12aa78ae243ab53b290dac4edccbc0678308f5d0ddf8019cefed1c7099ad84cc"
+      },
+      "formal/SphereWork/M638/Bridge.lean": {
+        ".olean": "9e4b69ef0545cb5f3f298c2b609c5bea5e8e452de711893cc3aa64defda57217",
+        ".sha256": "4ca399d60314104285a5f27066e3fa2f255534d5baebf5735ddb69c117746259"
+      },
+      "formal/SphereWork/M638/Cap.lean": {
+        ".olean": "c48fc84b57e193a8fb092fdb3e9ff124f3063d2d47f748dfd8be2af73191dbff",
+        ".sha256": "9516eb74f73238d9f0390eabfde79a122511facf6acd21314367f246c57d634d"
+      }
+    }
+  },
+  "axiomAllowlist": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "elapsedSeconds": 24.41,
+  "maxChildKiB": 7644176,
+  "head": "4234c124f6a57023bef2e0910a2260f3f00f728a",
+  "candidate": "4234c124f6a57023bef2e0910a2260f3f00f728a",
+  "base": "94e797c659de4b323bff390884252bb3158ed616",
+  "testedTree": "60e631bc778d10bbbcf1e2418906f3abf34c66e4",
+  "upstreamRun": 50303343572
+}

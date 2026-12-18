@@ -15,8 +15,14 @@
 [转换证明](formal/external/Bridges.lean)已在本项目工具链上核验。上游定义和定理类型已从固定提交提取，作为局部形参检查了两份模板中的转换。详情见[定义及归一化推导](formal/external/Sources.md)。
 
 * M636 已采用 [#849 的独立证明](formal/SphereProofs/M636.lean)。[整树验收](https://github.com/Phat-137/spherical-configuration-ecology-I/actions/runs/50294043190/job/155168882577)汇合 144 批及种子子树，直接核对了 `verifiedM636`。
-* M637、M638 的[七点专项检查](https://github.com/Phat-137/spherical-configuration-ecology-I/actions/runs/50303343572/job/155171001024)已在 Lean 4.36.0 导入固定版本的七点证明，核对三条上游声明和两个交付定理的传递公理。主线仍需接入该依赖。
-* M593–M595 的[八点上游编译](https://github.com/Phat-137/spherical-configuration-ecology-I/actions/runs/50303343572)尚未通过，三条交付定理待核验。
+* M637、M638 的[七点专项检查](https://github.com/Phat-137/spherical-configuration-ecology-I/actions/runs/50303343572/job/155171001024)已在 Lean 4.36.0 导入固定版本的七点证明，核对三条上游声明和两个交付定理的传递公理。[正式接入验收](https://github.com/Phat-137/spherical-configuration-ecology-I/actions/runs/50325012792)复用同一份编译产物。M637 使用全局唯一性，M638 直接使用近对跖区域的 `capSpec_sound` 和 `Final.hcap`。
+* M593–M595 的[八点上游编译](https://github.com/Phat-137/spherical-configuration-ecology-I/actions/runs/50325290013)复用六组已通过的产物，补验第 0、3 组后继续后续验证。三条交付定理待核验。
+
+### 复核七点外部依赖
+
+仅 M637、M638 可以导入 `ThomsonN7.Solution`。[七点依赖脚本](formal/seven.py)按[固定提交和源码摘要](formal/external/check_sources.py)取得源码，不在仓库中再分发。按 README 准备依赖后，在 formal 目录运行 `python -B accept.py M637 M638`。本地首次编译使用 Lean 4.36.0、单线程和一千万心跳，两题共用一份上游证明。
+
+Linux 上可将原始 Actions 归档保存在 `logs/archives/seven-50303343572.zip`，有仓库读取权限时也可从项目根目录运行 `python formal/seven.py` 下载。恢复前核对 ZIP、工具链和依赖清单的 SHA-256。归档过期后，独立源码核验可按上段命令进行。仅组装模式缺档即停止。
 
 ### 七点库仑势
 

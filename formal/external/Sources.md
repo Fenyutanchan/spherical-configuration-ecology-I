@@ -7,7 +7,7 @@
 |第 9.2.1 节第 4846 行，[M636](../任务卡/M636.md)、[M637](../任务卡/M637.md)、[M638](../任务卡/M638.md)|[Tran，双锥的合法性](https://github.com/huwngtran/thomson-n7-lean/blob/25f2fa53119273458cfbb3c4230904bffdd61e53/formal/lean/ThomsonN7/Solution.lean#L117)及[全局比较与唯一性](https://github.com/huwngtran/thomson-n7-lean/blob/25f2fa53119273458cfbb3c4230904bffdd61e53/formal/lean/ThomsonN7/Solution.lean#L17884-L17893)|[`seven_tasks`](Bridges.lean#L95) 证明 `SevenInput → M636 ∧ M637 ∧ M638`|
 |第 8.9 节第 4318–4320 行，[M593](../任务卡/M593.md)、[M594](../任务卡/M594.md)、[M595](../任务卡/M595.md)|[Kryvonos、Liehr 与 Taylor，非负指数定理](https://github.com/lukasliehr/Energy-Minimization-8-Points/blob/51c415bc78d4c3b164e4296d458a9d0e98c3f74d/LeanCode/AllS/ThomsonCompact/Main/Final.lean#L46-L51)|[`eight_tasks`](Bridges.lean#L207) 证明 `EightInput → M593 ∧ M594 ∧ M595`|
 
-**验收范围。** [Bridges.lean](Bridges.lean) 已在 Lean 4.36.0 下通过编译和传递公理检查。初版在 Lean 4.35.0 下对两份上游源码另把相关定义、原始定理类型按固定提交提取，将定理作为显式形参，实际检查了 [BindSeven.lean.in](BindSeven.lean.in) 和 [BindEight.lean.in](BindEight.lean.in) 中产生输入的推导。两个输入都是 `Prop` 定义。没有通过 `axiom` 加入任何外部结论。尚未在本项目工具链下完成上游证明本身的重编译，两个模板的真实 `import` 路径有待集成检验。六题都保留待交付状态。两组均属全文补充，主定理的证明不依赖它们。
+**验收范围。** [Bridges.lean](Bridges.lean) 已在 Lean 4.36.0 下通过编译和传递公理检查。初版在 Lean 4.35.0 下对两份上游源码另把相关定义、原始定理类型按固定提交提取，将定理作为显式形参，实际检查了 [BindSeven.lean.in](BindSeven.lean.in) 和 [BindEight.lean.in](BindEight.lean.in) 中产生输入的推导。两个输入都是 `Prop` 定义。没有通过 `axiom` 加入任何外部结论。M636 采用独立证明。M637 和 M638 已在 Lean 4.36.0 下导入七点上游的实际证明，见[接入说明](../../EXTERNAL.md)。八点三项仍在校验上游依赖。两组均属全文补充，主定理的证明不依赖它们。
 
 <a id="coulomb"></a>
 ## 一　七点库仑势

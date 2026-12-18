@@ -7,7 +7,7 @@
 |任务|压缩方法|原数量|现数量|压缩文件|
 |---|---|---:|---:|---:|
 |[M723](angular723/README.md)|6900 组共用径向比较，其余逐叶单割|1543262 条割|402872 条割及 14938 行判号|原流 15.73 MB，另附 1.24 MB|
-|[M729](compact729/README.md)|同法，使用 16 组边|9445469 条割|4179631 条割|122.57 MB|
+|[M729](prefix729/README.md)|低次保留单割，高次共用前缀比较|9445469 条割|2137871 条单割及 864793 条前缀|原流 122.57 MB，另附 4.42 MB 前缀见证|
 |[M733](compact733/README.md)|先排除不可行方向，再用顶点余量补偿混合项|8664866 个速度|2690115 个速度|11.53 MB|
 
 [M733 方向消元版](https://github.com/Phat-137/spherical-configuration-ecology-I/releases/tag/m733-cone-v1) · [M723、M729 压缩版](https://github.com/Phat-137/spherical-configuration-ecology-I/releases/tag/compact-mirror-v1)。在本目录运行 `python compact.py 723 get C723.bin 0` 只取第一块。省略最后的 0 即取整题，M729 换用 729 和独立文件名。按 [C723](C723.json)、[C729](C729.json) 中的 first 定位比较叶，每块至多 4096 叶。用 `python compact.py 723 check C723.bin` 检查整数范数。M733 使用[独立的读取方法](compact733/README.md)，无需下载前一版。

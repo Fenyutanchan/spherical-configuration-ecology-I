@@ -30387,6 +30387,7 @@
         "SphereTasks.Part6B"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "补充证明。核对库仑势外部输入的五个中间区间，排除各段与双锥能量并列。",
@@ -30437,7 +30438,7 @@
         "rieszFamily": "SphereTasks/Part6.lean#L76",
         "bipyramid": "SphereTasks/Common.lean#L71"
       },
-      "recognition": "文献结果待形式化",
+      "recognition": "已验收",
       "signature": "theorem verifiedM637 : M637",
       "numeric": {
         "group": "",
@@ -30470,6 +30471,7 @@
         "SphereTasks.Part6B"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "补充证明。对库仑势近对跖分支先定位内积，再以局部刚性确定等号构型。",
@@ -30521,7 +30523,7 @@
         "rieszFamily": "SphereTasks/Part6.lean#L76",
         "shape": "SphereSpace.lean#L53"
       },
-      "recognition": "文献结果待形式化",
+      "recognition": "已验收",
       "signature": "theorem verifiedM638 : M638",
       "numeric": {
         "group": "",
@@ -33075,7 +33077,7 @@
         }
       ],
       "paperURL": "../论文全文/七点与八点球面完全单调能量的全局实现与几何分类.md#L7831",
-      "leanStrategy": "使用[单割见证](../witnesses/compact729/README.md)，依 angles/narrow.tree 二分七角盒。在计算十六组边仿射下界时保留角差梯度的符号。由投影和及倍角和构造 $M=(H/\\sqrt{24},K/\\sqrt{24},R/4,J/\\sqrt{48},C/\\sqrt{48})$，其范数给比较高度。M428–M432 检查各段下界，末段上端点 0 表示一直到无穷。其余叶用投影平均及半差恢复 c、a、b、m、h、k、d，在整个叶盒验证 twoNarrow 的严格界，再用正高度恢复原点序。",
+      "leanStrategy": "先查[前缀见证](../witnesses/prefix729/README.md)。命中叶保留起始次数之前的单割段，从该次数起用四个前缀的弱主序比较覆盖所有高次。未命中叶沿用[单割见证](../witnesses/compact729/README.md)。依 angles/narrow.tree 二分七角盒。在计算十六组边仿射下界时保留角差梯度的符号。由投影和及倍角和构造 $M=(H/\\sqrt{24},K/\\sqrt{24},R/4,J/\\sqrt{48},C/\\sqrt{48})$，其范数给比较高度。M428–M432 检查各段下界，末段上端点 0 表示一直到无穷。其余叶用投影平均及半差恢复 c、a、b、m、h、k、d，在整个叶盒验证 twoNarrow 的严格界，再用正高度恢复原点序。",
       "safeguard": "X 已按 separatedFixed 标号，输出是函数相等。最后一对的角是负 z，涉及 $x+z$ 的两方向导数同号。",
       "declarations": [
         {
