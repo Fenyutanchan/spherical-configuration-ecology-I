@@ -1,0 +1,128 @@
+name: M636 parallel kernel verification
+on:
+  push:
+    branches: [verify/m636-parallel]
+permissions:
+  contents: read
+env:
+  SPHERE_JOBS: "1"
+  SPHERE_TIMEOUT: "10800"
+defaults:
+  run:
+    working-directory: formal
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - name: Install Lean and dependencies
+        run: |
+          mkdir -p "$RUNNER_TEMP/lean"
+          curl -fsSL --retry 3 https://github.com/leanprover/lean4/releases/download/v4.36.0/lean-4.36.0-linux.tar.zst -o "$RUNNER_TEMP/lean.tar.zst"
+          echo "2b7ab1ed8b92d2e6abfaf41344823b510064dbc9c0260cac73eb496ab2dea6eb  $RUNNER_TEMP/lean.tar.zst" | sha256sum --check -
+          tar -xf "$RUNNER_TEMP/lean.tar.zst" -C "$RUNNER_TEMP/lean" --strip-components=1
+          echo "$RUNNER_TEMP/lean/bin" >> "$GITHUB_PATH"
+          export PATH="$RUNNER_TEMP/lean/bin:$PATH"
+          python3 bootstrap.py
+      - run: python3 parallel636.py prepare
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: common
+          path: formal/common.tar
+          if-no-files-found: error
+          retention-days: 14
+  replay:
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      max-parallel: 48
+      matrix:
+        runner: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47]
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - name: Install Lean and dependencies
+        run: |
+          mkdir -p "$RUNNER_TEMP/lean"
+          curl -fsSL --retry 3 https://github.com/leanprover/lean4/releases/download/v4.36.0/lean-4.36.0-linux.tar.zst -o "$RUNNER_TEMP/lean.tar.zst"
+          echo "2b7ab1ed8b92d2e6abfaf41344823b510064dbc9c0260cac73eb496ab2dea6eb  $RUNNER_TEMP/lean.tar.zst" | sha256sum --check -
+          tar -xf "$RUNNER_TEMP/lean.tar.zst" -C "$RUNNER_TEMP/lean" --strip-components=1
+          echo "$RUNNER_TEMP/lean/bin" >> "$GITHUB_PATH"
+          export PATH="$RUNNER_TEMP/lean/bin:$PATH"
+          python3 bootstrap.py
+      - uses: actions/download-artifact@634f93cb2916e3fdff6788551b99b062d0335ce0
+        with:
+          name: common
+          path: formal
+      - name: Batch 1
+        run: |
+          i=$((${{ matrix.runner }} + 0))
+          python3 parallel636.py batch "$i"
+          echo "BATCH=$i" >> "$GITHUB_ENV"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: batch-${{ env.BATCH }}
+          path: formal/batch-${{ env.BATCH }}.tar
+          if-no-files-found: error
+          retention-days: 14
+      - name: Batch 2
+        run: |
+          i=$((${{ matrix.runner }} + 48))
+          python3 parallel636.py batch "$i"
+          echo "BATCH=$i" >> "$GITHUB_ENV"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: batch-${{ env.BATCH }}
+          path: formal/batch-${{ env.BATCH }}.tar
+          if-no-files-found: error
+          retention-days: 14
+      - name: Batch 3
+        run: |
+          i=$((${{ matrix.runner }} + 96))
+          python3 parallel636.py batch "$i"
+          echo "BATCH=$i" >> "$GITHUB_ENV"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: batch-${{ env.BATCH }}
+          path: formal/batch-${{ env.BATCH }}.tar
+          if-no-files-found: error
+          retention-days: 14
+  join:
+    needs: [prepare, replay]
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - name: Install Lean and dependencies
+        run: |
+          mkdir -p "$RUNNER_TEMP/lean"
+          curl -fsSL --retry 3 https://github.com/leanprover/lean4/releases/download/v4.36.0/lean-4.36.0-linux.tar.zst -o "$RUNNER_TEMP/lean.tar.zst"
+          echo "2b7ab1ed8b92d2e6abfaf41344823b510064dbc9c0260cac73eb496ab2dea6eb  $RUNNER_TEMP/lean.tar.zst" | sha256sum --check -
+          tar -xf "$RUNNER_TEMP/lean.tar.zst" -C "$RUNNER_TEMP/lean" --strip-components=1
+          echo "$RUNNER_TEMP/lean/bin" >> "$GITHUB_PATH"
+          export PATH="$RUNNER_TEMP/lean/bin:$PATH"
+          python3 bootstrap.py
+      - uses: actions/download-artifact@634f93cb2916e3fdff6788551b99b062d0335ce0
+        with:
+          name: common
+          path: formal
+      - uses: actions/download-artifact@634f93cb2916e3fdff6788551b99b062d0335ce0
+        with:
+          pattern: batch-*
+          path: formal
+          merge-multiple: true
+      - run: python3 parallel636.py join
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: final
+          path: formal/final.tar
+          if-no-files-found: error
+          retention-days: 14

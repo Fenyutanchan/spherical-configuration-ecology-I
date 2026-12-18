@@ -216,5 +216,15 @@ elab "m636_materialize " path:str : command => do
   let (n,b,a,d) := fromPath s
   emit (48-n) n ("r" ++ s) b a d
 
+
+/-- Join two already checked child declarations; never replay child trees. -/
+elab "m636_join " path:str : command => do
+  let s := path.getString
+  unless s.length < 48 && s.toList.all (fun c => c == '0' || c == '1') do
+    throwError "Invalid internal subdivision path"
+  let (n,b,a,d) := fromPath s
+  emitData ("r" ++ s) b a d
+  emitJoin (47-n) n ("r" ++ s)
+
 end ReplayMaterialize
 end Sphere.Work.M636
