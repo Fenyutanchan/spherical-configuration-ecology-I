@@ -2,6 +2,8 @@
 
 [任务卡](../任务卡/M723.md) · [认领登记](https://github.com/Phat-137/spherical-configuration-ecology-I/issues/284) · [原程序](../../论文全文/cert/mirror/four/global.cpp)
 
+优先取用[自适应次数段单割版](../witnesses/compact729/README.md)，每个比较叶的最后一段给出终点。下文的 45 块数据和固定尾段顺序供复现原版。两种格式共用树和高度表。
+
 认领者只需用 Lean 认证给定证书并证明覆盖。割平面的选择、次数段的划分、线性规划和非负乘子的搜索都已完成。交付仍为 `verifiedM723`，仅以 M428–M432 为前提。无需运行导出器。
 
 ## 取一块数据
